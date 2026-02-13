@@ -1,0 +1,11 @@
+.student-section {
+  width: 100%;
+  background-color: #f1f1f1;
+  padding: 20px;
+}
+
+.student-section-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
