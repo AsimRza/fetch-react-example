@@ -1,0 +1,84 @@
+/* Post Create Form */
+form {
+  background-color: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+  display: flex;
+  gap: 12px;
+}
+
+form input {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 20px;
+  background-color: #f0f2f5;
+  font-size: 15px;
+  outline: none;
+  transition: background-color 0.2s ease;
+}
+
+form input:focus {
+  background-color: #e4e6eb;
+}
+
+form input::placeholder {
+  color: #65676b;
+}
+
+form button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #1877f2;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+form button:hover {
+  background-color: #166fe5;
+}
+
+form button:active {
+  background-color: #1565d8;
+}
+
+/* Post List */
+.post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Individual Post (article) */
+.post-list article {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  transition: box-shadow 0.2s ease;
+}
+
+.post-list article:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.post-list article h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #050505;
+  margin: 0 0 8px 0;
+  line-height: 1.3;
+}
+
+.post-list article p {
+  font-size: 15px;
+  color: #1c1e21;
+  margin: 0;
+  line-height: 1.5;
+}

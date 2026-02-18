@@ -1,0 +1,27 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+}
+
+.main-list {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.main-list > *:first-child {
+  flex: 1;
+  max-width: 680px;
+}
+
+.main-list > *:last-child {
+  width: 360px;
+  position: sticky;
+  top: 76px;
+  height: fit-content;
+}
