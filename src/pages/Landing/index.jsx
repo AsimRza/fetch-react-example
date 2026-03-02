@@ -2,6 +2,7 @@ import Header from "./Header";
 import Posts from "./Posts";
 import Message from "./Message";
 import "./index.css";
+import { Outlet } from "react-router-dom";
 
 const Landing = () => {
   return (

@@ -1,7 +1,7 @@
-import React from "react";
 import "./index.css";
-import PostList from "./PostList";
+
 import { useMessage } from "../MessageProvider";
+import { Outlet } from "react-router-dom";
 
 const Posts = () => {
   const { count, readAllMessages } = useMessage();
@@ -11,9 +11,7 @@ const Posts = () => {
         <input type="text" placeholder="Write a post..." />
         <button type="submit">Post</button>
       </form>
-
-      <PostList />
-
+      <Outlet />
       <button onClick={readAllMessages}>
         Read message <span>{count}</span>
       </button>

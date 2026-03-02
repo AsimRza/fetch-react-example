@@ -12,7 +12,6 @@ export const MessageProvider = ({ children }) => {
   return (
     <MessageContent.Provider value={{ count, readAllMessages }}>
       {children}
-      <h1>I am crazy developer!</h1>
     </MessageContent.Provider>
   );
 };
