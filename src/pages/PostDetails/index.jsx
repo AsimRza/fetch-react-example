@@ -3,29 +3,44 @@ import { useParams, Link } from "react-router-dom";
 import "./index.css";
 import { ROUTES_LINK } from "../../consts";
 import axios from "axios";
+import { useQuery } from "@tanstack/react-query";
 
 const PostDetails = () => {
-  const [post, setPost] = React.useState(null);
-  const [loading, setLoading] = React.useState(false);
-
   const params = useParams();
 
-  console.log(params);
+  const {
+    data: post,
+    isLoading,
+    isError,
+    error,
+  } = useQuery({
+    queryKey: ["postDetails", params.id],
+    queryFn: () =>
+      axios
+        .get(`https://jsonplaceholder.typicode.com/posts/${params.id}`) //senan
+        .then((resp) => resp.data),
+  });
 
-  React.useEffect(() => {
-    setLoading(true);
-    axios
-      .get(`https://jsonplaceholder.typicode.com/posts/${params.id}`)
-      .then((resp) => setPost(resp.data))
-      .finally(() => setLoading(false));
-  }, []);
-
-  if (loading)
+  if (isLoading)
     return (
       <div className="post-details-page">
         <p>Loading...</p>
       </div>
     );
+
+  if (isError) {
+    return (
+      <div className="post-details-page">
+        <p
+          style={{
+            color: "red",
+          }}
+        >
+          {error.message}
+        </p>
+      </div>
+    );
+  }
 
   if (!post)
     return (

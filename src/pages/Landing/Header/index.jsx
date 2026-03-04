@@ -3,6 +3,7 @@ import "./index.css";
 import { useMessage } from "../MessageProvider";
 const Header = () => {
   const { count, readAllMessages } = useMessage();
+
   return (
     <header className="header">
       <form className="search">

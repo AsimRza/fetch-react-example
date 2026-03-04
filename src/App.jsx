@@ -4,6 +4,7 @@ import "./App.css";
 
 import PageRoutes from "./Routes";
 import { ROUTES_LINK } from "./consts";
+import axios from "axios";
 
 //BrowserRouter,ROutes,Route,Link,NavLink,Navigate,Outlet,useNavigate,useLocation,useParams... ProtectedRoute
 
@@ -12,6 +13,7 @@ function App() {
     <>
       <h1 className="text-xl font-bold underline text-red-500">Hello world!</h1>
       <header>
+        <button>Retry</button>
         <h2>Beu </h2>
 
         <nav>
